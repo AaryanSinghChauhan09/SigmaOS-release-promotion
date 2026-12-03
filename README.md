@@ -1,6 +1,6 @@
 # SigmaOS-release-promotion
 
-SigmaOS release-promotion component (Arch Linux inspired)
+SigmaOS release-promotion component (SigmaOS inspired)
 
 - **Category:** DevOps
 - **Engine:** build_ci

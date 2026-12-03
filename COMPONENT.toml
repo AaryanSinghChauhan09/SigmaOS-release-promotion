@@ -3,7 +3,7 @@ name = "SigmaOS-release-promotion"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "SigmaOS release-promotion component (Arch Linux inspired)"
+description = "SigmaOS release-promotion component (SigmaOS inspired)"
 upstream = []
 
 [contract]
