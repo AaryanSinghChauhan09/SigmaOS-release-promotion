@@ -1,6 +1,6 @@
 ---
 name: sigmaos-release-promotion-maintenance
-description: Maintain SigmaOS-release-promotion (system): SigmaOS release-promotion component (SigmaOS inspired)
+description: "Maintain SigmaOS-release-promotion (system): SigmaOS release-promotion component (SigmaOS inspired)"
 ---
 
 # SigmaOS-release-promotion Maintenance & Parity Skill
