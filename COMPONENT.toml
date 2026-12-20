@@ -3,7 +3,7 @@ name = "SigmaOS-release-promotion"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "SigmaOS release-promotion component (SigmaOS inspired)"
+description = "Release promotion component (DevOps) for the SigmaOS fleet"
 upstream = []
 
 [contract]
