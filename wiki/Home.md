@@ -1,6 +1,6 @@
 # SigmaOS-release-promotion
 
-SigmaOS release-promotion component (SigmaOS inspired)
+Release promotion component (DevOps) for the SigmaOS fleet.
 
 ## Overview
 
