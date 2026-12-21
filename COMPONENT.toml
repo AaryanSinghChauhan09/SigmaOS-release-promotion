@@ -7,7 +7,7 @@ description = "Release promotion component (DevOps) for the SigmaOS fleet"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-release-promotion"]
 depends_on = []
 
 [maturity]
