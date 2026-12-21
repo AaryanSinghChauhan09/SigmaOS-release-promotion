@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-release-engineering`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-release-engineering. Repo archived (reversible via unarchive).
+
 ## Next milestone
 
 Hardware and runtime integration
