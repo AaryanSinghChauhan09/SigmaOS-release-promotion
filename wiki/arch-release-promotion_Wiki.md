@@ -4,7 +4,7 @@ SigmaOS release-promotion component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-release-promotion`
 - **Maturity:** Implemented
 - **Language:** rust
 
