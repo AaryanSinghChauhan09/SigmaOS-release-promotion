@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS release-promotion component (SigmaOS inspired)
+- **Description:** Release promotion component (DevOps) for the SigmaOS fleet
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-release-promotion` · Version `0.1.0` · Kind `build_ci` · Category `DevOps`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
