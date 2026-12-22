@@ -3,7 +3,7 @@ name = "sigmaos-release-promotion"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS sigmaos_release_promotion component"
+description = "Release promotion component (DevOps) for the SigmaOS fleet"
 
 [lib]
 name = "sigmaos_release_promotion"
